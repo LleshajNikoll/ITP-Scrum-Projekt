@@ -99,4 +99,3 @@ Die zehn User Stories folgen dem Trello-Stand. Im Product Backlog stehen **US-07
 6. [Kurzpräsentation](Pr%C3%A4sentation/Scrum-Projekt_HTL-Verleih.pptx)
 
 Auf dem [Trello-Board](https://trello.com/b/2qtTc2aG/itp-scrum-projekt) stehen das Product Backlog, die drei Sprints und der Stand der schulischen Planungsarbeit. Bis zur Gesamtabgabe ergänzen wir die tatsächlichen Review- und Retro-Ergebnisse sowie die persönliche Reflexion jedes Teammitglieds.
->>>>>>> ab887b0c01ed81b153ff1a4da3724d676263ff79
