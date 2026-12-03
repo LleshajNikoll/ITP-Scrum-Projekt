@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # HTL-Verleih – Scrum-Projekt
 
 ## Projektziel
