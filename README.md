@@ -1,43 +1,3 @@
-# HTL-Verleih – Scrum-Projekt
-
-## Projektziel
-
-Geplant wird eine Web-Anwendung für den Geräteverleih der HTL. Sie soll die heute verteilten Excel-Listen, E-Mails und Papierzettel durch einen nachvollziehbaren Ablauf für Verfügbarkeit, Anfragen, Ausgabe und Rückgabe ersetzen. Im Schulprojekt wird **geplant, nicht programmiert**.
-
-Die Unterlagen sollen einem anderen Team ermöglichen, am nächsten Tag mit der Umsetzung zu beginnen. Ungeklärte Regeln sind deshalb als offene Fragen gekennzeichnet und nicht als bereits beschlossene Anforderungen dargestellt.
-
-## Rahmen und Kapazität
-
-- Geplantes Entwicklungsteam: 3 Personen
-- Verfügbare Projektzeit: 2 Stunden pro Person und Woche
-- Sprintlänge: 1 Woche; insgesamt 3 Sprints
-- Bruttokapazität: 6 Personenstunden pro Sprint, 18 Personenstunden insgesamt
-- Die Unterrichtszeit für unsere eigene Planung ist davon getrennt zu betrachten.
-
-Die Schätzungen im Backlog sind vorläufig. Scrum-Events und Abstimmung müssen bei der Sprintprognose mitgerechnet werden.
-
-## Projektboard
-
-[Trello-Board: ITP Scrum-Projekt](https://trello.com/b/2qtTc2aG/itp-scrum-projekt)
-
-Die Listen und Karten bilden den aktuellen Planungsstand ab. Sprint 1 plant Verfügbarkeit und Reservierung. Details und Nachweise dazu stehen in [Sprint 1 – Planung und Teilabgabe](Projektdokumente/Sprint1-Planung.md).
-
-## Unterlagen
-
-| Datei | Zweck |
-|---|---|
-| [Sprint1-Planung.md](Projektdokumente/Sprint1-Planung.md) | Sprintziel, US-01/US-02, Prüffälle, Kapazitätsprüfung, Rollenentwurf und offene Teilabgabe-Schritte |
-| `Projektdokumente/` | Weitere Planungsdokumente; werden bis zur Gesamtabgabe als PDF bereitgestellt |
-| `Präsentation/` | Abschlusspräsentation für fünf Minuten plus Live-Demo des Boards |
-
-## Sprint-1-Stand
-
-Der Sprint-1-Plan und die Kriterien für US-01/US-02 sind im Sprint-1-Dokument festgehalten. Die Sprint-1-Karte zeigt aktuell 5/5 abgehakte Arbeitsschritte. Diese Board-Angabe ist der dokumentierte Teamstatus; GitHub-Zugriff und Teams-Abgabe sollten vor der endgültigen Übergabe in den jeweiligen Systemen geprüft werden. Review und Retrospektive werden mit den tatsächlichen Ergebnissen ergänzt.
-
-## Datenschutz und GPS
-
-Die Verfügbarkeitsabfrage soll keine Namen anderer Ausleihender anzeigen. GPS-Ortung wird nicht als festgelegte Lösung übernommen: Zuerst wird das zugrunde liegende Problem geklärt und geprüft, ob Gerätestatus und Ausleihhistorie ausreichen.
-=======
 # HTL-Verleih
 
 Scrum-Projektplanung für ITP · 4AHIT · Schuljahr 2026/27
@@ -65,9 +25,11 @@ Nikoll, Edin und Samuel arbeiten gemeinsam an der schulischen Projektplanung.
 - [x] GitHub-Repository anlegen und den Projektauftrag in der README festhalten.
 - [x] Scrum-Rollen dokumentieren.
 - [x] Erste User Stories mit Akzeptanzkriterien in Trello priorisieren.
-- [ ] Lesezugriff für Al und Bn auf Repository und Trello prüfen.
-- [ ] Sprint-1-Review und Retrospektive mit den tatsächlichen Ergebnissen festhalten.
-- [ ] Links zum Repository und zum Board in Teams abgeben.
+- [ ] Lesezugriff prüfen. Beide Lehrpersonen sind Trello-Mitglieder. Auf GitHub ist Altermüllers Lesezugriff bestätigt. Brandners Zugriff ist noch offen.
+- [ ] Tatsächliche Review- und Retro-Ergebnisse für Sprint 1 verorten. Die Teilabgabe ist in Trello als erledigt markiert.
+- [ ] Ablage der beiden Links in Teams verifizieren.
+
+Die [Sprint-1-Planung](Projektdokumente/Sprint1-Planung.md) enthält das Sprintziel, die Prüffälle T01 und T02, die Kapazitätsprüfung und den Nachweisstand. Trello zeigt für die Planungsaufgabe 5 von 5 abgehakte Arbeitsschritte.
 
 ## Geplante Umsetzung
 
@@ -86,7 +48,9 @@ Die zehn User Stories folgen dem Trello-Stand. Im Product Backlog stehen **US-07
 ## Ausleihregeln
 
 - Eine Sammelanfrage wird zuerst eingereicht. Erst nach erneuter Bestandsprüfung durch eine berechtigte Person gilt sie als bestätigt.
+- In Sprint 1 sehen angemeldete Personen nur ihre eigenen Anfragen. Ein direkter Aufruf einer fremden Anfrage wird abgewiesen. Das Team prüft dies mit zwei Schulkonten.
 - Bei der Ausgabe unterschreibt die ausleihende Person. Die Geräteverwaltung hält Gerät, Zustand, Zubehör und Rückgabedatum fest und erkennt überfällige Rückgaben.
+- Nach der Rückgabe bleibt das Gerät bis zur dokumentierten Bereinigungsprüfung für neue Anfragen gesperrt. Eine vorhandene Defektsperre bleibt bestehen.
 - Das Schulkonto genügt zur Zuordnung. GPS-Ortung und die separate Erfassung privater Kontaktdaten sind nicht vorgesehen.
 
 ## Projektunterlagen
