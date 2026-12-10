@@ -31,6 +31,10 @@ Nikoll, Edin und Samuel arbeiten gemeinsam an der schulischen Projektplanung.
 
 Die [Sprint-1-Planung](Projektdokumente/Sprint1-Planung.md) enthält das Sprintziel, die Prüffälle T01 und T02, die Kapazitätsprüfung und den Nachweisstand. Trello zeigt für die Planungsaufgabe 5 von 5 abgehakte Arbeitsschritte.
 
+## Sprint 2 – Ausgabe, Rückgabe und Defekte
+
+Die [Sprint-2-Planung (PDF)](Projektdokumente/Sprint2-Planung.pdf) dokumentiert Sprintziel, US-03/US-04, Prüffälle T03/T04, den Planungsentscheid zu US-07 und den aktuellen Stand von Review und Retrospektive. Tatsächliches Feedback von Samuel sowie Teamzustimmung zu US-07 und zur Retro-Maßnahme sind in den verfügbaren Quellen noch nicht nachgewiesen; diese Punkte sind im Dokument ausdrücklich als offen markiert. Die editierbare [Markdown-Fassung](Projektdokumente/Sprint2-Planung.md) liegt ebenfalls im Repo.
+
 ## Geplante Umsetzung
 
 Für die schulische Planung stehen drei Einheiten zu je zwei UE zur Verfügung. Die geplante Umsetzung umfasst drei Wochensprints. Bei drei Personen mit je zwei Stunden pro Woche sind das sechs Personenstunden pro Sprint und 18 Personenstunden insgesamt.
