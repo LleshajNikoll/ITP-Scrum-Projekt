@@ -12,10 +12,22 @@ In ITP planen wir dafür eine Webanwendung. Die folgenden Unterlagen erklären, 
 | --- | --- |
 | [Projektplanung](Projektdokumente/Projektplanung.pdf) | S. 1–2 Rollen und Stunden, S. 3–6 alle zehn Stories mit Akzeptanzkriterien und Prüffällen, S. 7 Datenmodell und Definition of Done |
 | [Änderungsprotokoll](Projektdokumente/Aenderungsprotokoll.pdf) | Was bei Meldung B warten müsste und wie sich die sechs Stunden ausgehen. Die Zuteilung ist noch offen. |
-| [Review und Retro](Projektdokumente/Reviews-und-Retros.pdf) | S. 1 Sprint 1, S. 2–4 Sprint 2 mit Samuels Beitrag, S. 5 Sprint 3. Zum Ausfüllen der Gesprächsergebnisse die PDF herunterladen. |
+| [Review und Retro](Projektdokumente/Reviews-und-Retros.pdf) | S. 1–2 Sprint 1, S. 3–5 Sprint 2, S. 6–7 Sprint 3. Samuels Beiträge sind eingetragen. Gemeinsame Beschlüsse und Termine sind noch zu ergänzen. |
 | [Endpräsentation](Pr%C3%A4sentation/HTL-Verleih.pdf) | Sechs Folien mit Links für die Live-Demo auf der letzten Seite |
 
-Die beiden Beiträge zu Sprint 2 lassen sich auch in Word bearbeiten. Hier sind [Samuels Rückmeldung zum Review](Projektdokumente/Sprint-Review-2.docx) und [sein Beitrag zur Retro](Projektdokumente/Retro-Sprint-2.docx).
+## Review und Retro je Sprint
+
+| Sprint | Review | Retrospektive |
+| --- | --- | --- |
+| 1 | [Suche und Sammelanfrage](Projektdokumente/Review-Sprint-1.pdf) | [Rückblick auf den Projektstart](Projektdokumente/Retrospektive-Sprint-1.pdf) |
+| 2 | [Ausgabe und Rücknahme, Word](Projektdokumente/Sprint-Review-2.docx) | [Samuels Beitrag, Word](Projektdokumente/Retro-Sprint-2.docx) und [Edins Entwurf](Projektdokumente/Retrospektive-Sprint-2.pdf) |
+| 3 | [Erinnerung und Auswertung](Projektdokumente/Review-Sprint-3.pdf) | [Rückblick auf den Abschluss](Projektdokumente/Retrospektive-Sprint-3.pdf) |
+
+Samuel hat seine Rückmeldung zu Sprint 1 am 17. Dezember nachgeholt. Für Sprint 2 gilt die Rechnung aus dem Wochenplan mit 3 h für US-03, 1,5 h für US-04 und 1,5 h für Besprechungen und Prüfung. Edins früherer Entwurf enthält noch eine andere Aufteilung.
+
+## Persönliche Reflexionen
+
+[Samuel Grasberger](Reflexionen/Reflexion-Samuel-Grasberger.pdf) und [Edin Tafiloski](Reflexionen/Reflexion-Edin-Tafiloski.pdf)
 
 ## Wer kümmert sich worum?
 
@@ -39,9 +51,9 @@ Für später bleiben die digitale Prüfliste zur Bereinigung, der Langzeitverlei
 
 ## Was fehlt noch?
 
-- [ ] Samuel klärt, welche Meldung für Gruppe 3 gilt. Bisher haben wir keine Story dafür verschoben.
+- [ ] Samuel fragt nach, welche [Kundenmeldung aus Sprint 2](https://trello.com/c/5AqPx9zK) Gruppe 3 erhalten hat. Meldung B ist ein Beispiel. Bisher haben wir keine Story dafür verschoben.
 - [ ] Nikoll ergänzt mit uns die tatsächlichen Ergebnisse der Reviews und Retros. Fehlende Gespräche holen wir nach.
-- [ ] Jeder schreibt rund 150 Wörter zum eigenen Beitrag, zur wichtigsten Erkenntnis und dazu, was er anders machen würde. Jeder legt seine PDF mit einem eigenen Commit ab.
+- [ ] Nikoll ergänzt seine persönliche Reflexion als PDF mit einem eigenen Commit.
 - [ ] Wir proben fünf Minuten mit dem Live-Board. Alle drei sprechen und beantworten danach Fragen.
 - [ ] Wir prüfen die Zugänge für beide Lehrer sowie die beiden Links in Teams und vergleichen die letzte GitHub-Fassung mit dem Board.
 
