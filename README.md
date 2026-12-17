@@ -1,54 +1,55 @@
 # HTL-Verleih
 
-**4AHIT · ITP · Gruppe 3 · Sprint 3 vom 17.12.2026**
+4AHIT, Gruppe 3 · 17. Dezember 2026 · [Trello-Board](https://trello.com/b/2qtTc2aG/itp-scrum-projekt)
 
-[Zum Trello-Board](https://trello.com/b/2qtTc2aG/itp-scrum-projekt)
+Eine Klasse gibt zwölf Laptops zurück. Auf dem Tisch liegen aber nur elf Netzteile. Zu welchem Laptop fehlt eines? Genau das wollen wir bei der Ausgabe festhalten. Die Lehrperson stellt einen Antrag für die ganze Klasse, die Geräteverwaltung vermerkt das Zubehör bei jedem einzelnen Gerät.
 
-Eine Lehrperson braucht zwölf Laptops, bei der Rückgabe fehlt ein Netzteil. Unsere Planung zeigt, wie die Schule den Bestand prüft, die Geräte gemeinsam ausgibt und das fehlende Zubehör dem richtigen Vorgang zuordnet. Die Software selbst ist noch nicht entwickelt.
+In ITP planen wir dafür eine Webanwendung. Die folgenden Unterlagen erklären, wie das nächste Team mit der Umsetzung beginnen kann.
 
-## Aktuelle Unterlagen
+## Aktueller Stand
 
-| Dokument | Inhalt |
+| Unterlage | Wo finde ich was? |
 | --- | --- |
-| [Projektplanung](Projektdokumente/Projektplanung.pdf) | Rollen und Auftrag auf S. 1, Stunden je Person auf S. 2, US-01 bis US-10 mit Prüffällen auf S. 3–6, Übergabe und Definition of Done auf S. 7 |
-| [Änderungsprotokoll](Projektdokumente/Aenderungsprotokoll.pdf) | Stand der Kundenmeldung und durchgerechneter Vorschlag zu Meldung B |
-| [Review und Retrospektive](Projektdokumente/Reviews-und-Retros.pdf) | Ein ausfüllbares Blatt je Sprint. Gesprächsergebnisse sind noch offen. Zum Ausfüllen die PDF herunterladen. |
-| [Endpräsentation](Pr%C3%A4sentation/HTL-Verleih.pdf) | Sechs Folien mit Links zur Live-Demo auf der letzten Folie |
+| [Projektplanung](Projektdokumente/Projektplanung.pdf) | S. 1–2 Rollen und Stunden, S. 3–6 alle zehn Stories mit Akzeptanzkriterien und Prüffällen, S. 7 Datenmodell und Definition of Done |
+| [Änderungsprotokoll](Projektdokumente/Aenderungsprotokoll.pdf) | Was bei Meldung B warten müsste und wie sich die sechs Stunden ausgehen. Die Zuteilung ist noch offen. |
+| [Review und Retro](Projektdokumente/Reviews-und-Retros.pdf) | S. 1 Sprint 1, S. 2–4 Sprint 2 mit Samuels Beitrag, S. 5 Sprint 3. Zum Ausfüllen der Gesprächsergebnisse die PDF herunterladen. |
+| [Endpräsentation](Pr%C3%A4sentation/HTL-Verleih.pdf) | Sechs Folien mit Links für die Live-Demo auf der letzten Seite |
 
-## Wer macht was?
+Die beiden Beiträge zu Sprint 2 lassen sich auch in Word bearbeiten. Hier sind [Samuels Rückmeldung zum Review](Projektdokumente/Sprint-Review-2.docx) und [sein Beitrag zur Retro](Projektdokumente/Retro-Sprint-2.docx).
 
-| Person | Rolle | Aufgabe für den Abschluss |
-| --- | --- | --- |
-| Samuel Grasberger | Product Owner | [Backlog und Prüffälle](https://trello.com/c/IAXEaJHX) abgleichen, Kundenmeldung klären und Umfang festlegen |
-| Nikoll Lleshaj | Scrum Master | [Review und Retro](https://trello.com/c/jf4U5D2a) moderieren, Ergebnisse festhalten und US-06 prüfen |
-| Edin Tafiloski | Developer | US-05 und die Geräteabläufe prüfen, [Präsentation und Live-Demo](https://trello.com/c/lNLMmnMt) vorbereiten |
+## Wer kümmert sich worum?
 
-Jürgen Altermüller und Christoph Brandner sind die Kunden. Alle drei Teammitglieder planen und schätzen gemeinsam. Git hält die Änderungen fest, Trello zeigt die Zuständigkeiten und die PDFs ergeben eine einheitliche Fassung für die Übergabe.
+- **Samuel Grasberger, Product Owner** klärt die [Kundenmeldung](https://trello.com/c/5AqPx9zK) mit Prof. Altermüller und Prof. Brandner. In Sprint 2 hat er die Rückgabe und die Defektsperre beschrieben.
+- **Nikoll Lleshaj, Scrum Master** leitet die Besprechungen, hält [Review und Retro](https://trello.com/c/jf4U5D2a) fest und plant die Auswertung.
+- **Edin Tafiloski, Developer** prüft die Geräteabläufe, plant die Erinnerung und bereitet [Präsentation und Live-Demo](https://trello.com/c/lNLMmnMt) vor.
 
-## Drei Wochen für den geplanten Prototyp
+Die beiden Lehrer sind unsere Kunden. Wir drei schätzen die Arbeit gemeinsam. In Trello sieht man, wer eine Karte betreut. In Git kann man nachlesen, wer die Unterlagen geändert hat.
 
-| Sprint | Geplantes Ergebnis | Arbeit an den Stories | Abstimmung und Prüfung | Reserve |
-| --- | --- | ---: | ---: | ---: |
-| [1](https://trello.com/c/pGrDNggb) | US-01 Suche und US-02 Sammelanfrage | 4 h 30 min | 1 h 30 min | 0 |
-| [2](https://trello.com/c/qDSBUayO) | US-03 Übergabe und US-04 Defektsperre | 3 h + 1 h 30 min | 1 h 30 min | 0 |
-| [3](https://trello.com/c/00QSchmV) | US-05 Erinnerung und US-06 Auswertung | 3 h 45 min | 1 h 30 min | 45 min |
+## Was geht sich in drei Wochen aus?
 
-Jede Person hat pro Woche zwei Stunden. Die 18 Personenstunden setzen vorhandene Schulkonten, Inventardaten, eine Datenbank und Standardformulare voraus. Die Schätzungen von 8, 8 und 6 Story Points vergleichen den relativen Aufwand.
+Jeder hat zwei Stunden pro Woche. Damit stehen uns pro Sprint sechs Personenstunden zur Verfügung. Die Zeiten sind Schätzungen für einen Prototyp mit vorhandenen Schulkonten, Inventardaten, Datenbank und Standardformularen.
 
-Im Backlog bleiben die eigene Bereinigungsfunktion, Langzeitausleihe, Schadensmeldung und die geschützte Historie. Bis US-07 dokumentiert die Verwaltung den Gerätecheck manuell. Zugriffsschutz gilt ab der ersten Anfrage. GPS entfällt, weil die unterschriebene Übergabe die Verantwortung klärt.
+| Sprint | Geplante Funktionen | Abstimmung und Prüfung | Reserve |
+| --- | --- | ---: | ---: |
+| [1](https://trello.com/c/pGrDNggb) | US-01 Suche (1 h 45 min) und US-02 Sammelanfrage (2 h 45 min) | 1 h 30 min | 0 min |
+| [2](https://trello.com/c/qDSBUayO) | [US-03 Rückgabe](https://trello.com/c/xGUixMhW) (3 h) und [US-04 Sperre](https://trello.com/c/qzl8kgp5) (1 h 30 min) | 1 h 30 min | 0 min |
+| [3](https://trello.com/c/00QSchmV) | US-05 Erinnerung (1 h 30 min) und US-06 Nutzungsübersicht (2 h 15 min) | 1 h 30 min | 45 min |
 
-## Was aus Sprint 2 noch offen ist
+Für später bleiben die digitale Prüfliste zur Bereinigung, der Langzeitverleih, die Schadensmeldung und die Ausleihhistorie. Bis dahin prüft die Verwaltung zurückgegebene Geräte von Hand und hält sie bis zur Freigabe gesperrt. Fremde Anfragen sind schon ab Sprint 1 geschützt.
 
-- [Kundenmeldung](https://trello.com/c/5AqPx9zK) mit der Schule klären. Nur falls Meldung B gilt, ersetzt US-08 die Statistik in Sprint 3. Bisher wurde keine Story dafür verschoben.
-- [US-03](https://trello.com/c/xGUixMhW) und [US-04](https://trello.com/c/qzl8kgp5) sind als Planung ausgearbeitet. Samuel hat beide Fälle am 10.12. dokumentiert. Die Kommentare belegen keinen gemeinsamen Reviewtermin.
-- Für alle drei Sprints tatsächliche Rückmeldungen und Retro-Maßnahmen zusammentragen. Fehlende Gespräche nachholen und das tatsächliche Datum eintragen.
+## Was fehlt noch?
 
-## Vor der Abgabe
+- [ ] Samuel klärt, welche Meldung für Gruppe 3 gilt. Bisher haben wir keine Story dafür verschoben.
+- [ ] Nikoll ergänzt mit uns die tatsächlichen Ergebnisse der Reviews und Retros. Fehlende Gespräche holen wir nach.
+- [ ] Jeder schreibt rund 150 Wörter zum eigenen Beitrag, zur wichtigsten Erkenntnis und dazu, was er anders machen würde. Jeder legt seine PDF mit einem eigenen Commit ab.
+- [ ] Wir proben fünf Minuten mit dem Live-Board. Alle drei sprechen und beantworten danach Fragen.
+- [ ] Wir prüfen die Zugänge für beide Lehrer sowie die beiden Links in Teams und vergleichen die letzte GitHub-Fassung mit dem Board.
 
-- [ ] Jede Person schreibt rund 150 Wörter zu eigenem Beitrag, wichtigster Erkenntnis und einer konkreten Verbesserung. Je eine PDF mit dem eigenen Konto und eigenem Commit im Ordner `Reflexionen` ablegen.
-- [ ] Fünf Minuten mit Live-Board proben. Samuel eröffnet mit der Sammelanfrage, Nikoll erklärt Stunden und Änderungsvariante, Edin zeigt Rückgabe und Bereinigung. Danach sind drei Minuten für Fragen vorgesehen.
-- [ ] Nach der Gegenprüfung Board, Protokolle und Links abgleichen. Zugriff für beide Lehrpersonen und Abgabe der Links in Teams prüfen.
+## Unterlagen aus Sprint 1 und 2
 
-## Frühere Arbeitsstände
+Die ursprünglichen Dateien liegen wieder unter [Projektdokumente](Projektdokumente). Sie zeigen, wie sich unsere Planung entwickelt hat. Für Rollen, Stunden und Aufgaben gilt der Stand vom 17. Dezember oben.
 
-Im [Archiv](Archiv) liegen die Dateien mit Datum 03.12., die alten Sprintplanungen und die PowerPoint aus Sprint 2. Sie enthalten zum Teil die frühere Rollenzuordnung. Für die Übergabe gelten die vier oben verlinkten PDFs. [Stand vor Sprint 3](https://github.com/LleshajNikoll/ITP-Scrum-Projekt/tree/35d011c7e56b7240255b7df14f162ac04ef8d3d8).
+- [Projektziele](Projektdokumente/2026-12-03_Projektziele_Projektumfang.pdf), [erste User Stories](Projektdokumente/2026-12-03_User-Stories.pdf) und [Verleihprozess](Projektdokumente/2026-12-03_Verleihprozess.pdf)
+- [Risiken und offene Fragen](Projektdokumente/2026-12-03_Risiken_Offene-Fragen.pdf) und [erster Scrum-Plan](Projektdokumente/2026-12-03_Scrum-Plan.pdf)
+- [Planung für Sprint 1](Projektdokumente/Sprint1-Planung.md) und [Planung für Sprint 2](Projektdokumente/Sprint2-Planung.pdf)
+- [PowerPoint aus Sprint 2](Pr%C3%A4sentation/Scrum-Projekt_HTL-Verleih.pptx)
